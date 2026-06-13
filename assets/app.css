@@ -1,0 +1,27 @@
+body{
+font-family:Arial;
+margin:40px;
+background:#f4f4f4;
+}
+
+form{
+background:white;
+padding:20px;
+border-radius:8px;
+}
+
+input,
+textarea{
+width:100%;
+padding:10px;
+margin-top:10px;
+}
+
+button{
+padding:10px 20px;
+cursor:pointer;
+}
+
+h2{
+color:#333;
+}
